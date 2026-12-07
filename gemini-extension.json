@@ -1,0 +1,13 @@
+{
+  "name": "obd-code-lookup",
+  "version": "1.0.0",
+  "description": "Look up a check engine light code: meaning, severity, causes and step-by-step checks. Free, no sign-in. By Adelyons (Check Engine 3D).",
+  "mcpServers": {
+    "obdcodes": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/obdcodes/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
